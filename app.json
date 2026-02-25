@@ -9,13 +9,15 @@
     "newArchEnabled": true,
     "scheme": "blurheaderrepro",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mozzius.blur-header-repro"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "src/assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      }
+      },
+      "package": "com.mozzius.blurheaderrepro"
     },
     "web": {
       "favicon": "src/assets/images/favicon.png"
